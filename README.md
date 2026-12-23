@@ -1,6 +1,6 @@
 # DesktopBlocks
 
-**Version 1.0.0 — Multi-platform**
+**Version 1.0.0 - Multi-platform**
 
 DesktopBlocks is a transparent, full-screen falling-block puzzle game that runs directly over your desktop. Instead of opening a separate game board, it uses your entire primary screen as the playing field, leaving the applications and wallpaper underneath visible.
 
@@ -23,7 +23,7 @@ DesktopBlocks is a transparent, full-screen falling-block puzzle game that runs 
 | Linux (Wayland) | GTK 3 + GtkLayerShell | Tested on KDE Plasma |
 | Windows | PySide6 (Qt 6) | Experimental; Qt backend tested on Linux only |
 | Linux (X11) | GTK 3 + GtkLayerShell | Not supported |
-| macOS | — | Not supported |
+| macOS | - | Not` supported |
 
 ## Installation
 
